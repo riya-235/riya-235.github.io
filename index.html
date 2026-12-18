@@ -126,6 +126,8 @@
                         <span>Raspberry Pi</span>
                         <span>Arduino</span>
                         <span>I2C / UART</span>
+                        <span>CAN</span>
+                        <span>KiCad</span>
                         <span>LoRa / GNSS</span>
                     </div>
 
@@ -214,6 +216,113 @@
     </div>
 
 </article>
+
+            <!-- BATTERY VOLTAGE MONITOR (TARS) -->
+
+            <article class="project-card reverse">
+
+                <div class="project-placeholder">
+                    <div>
+                        <span>⚡</span>
+                        <h4>Battery Voltage Monitor</h4>
+                    </div>
+                </div>
+
+                <div class="project-content">
+
+                    <p class="project-label">AVIONICS · TARS AT UC SAN DIEGO</p>
+
+                    <h3>Battery Voltage Monitor</h3>
+
+                    <p>
+                        Designed a battery voltage monitor board for TARS's balloon
+                        payload flight computer. A full LiPo cell reaches 4.2 V, above
+                        the ESP32's 3.3 V analog limit, so I designed a voltage divider
+                        that scales it down safely.
+                    </p>
+
+                    <p>
+                        I chose 22 kΩ and 68 kΩ resistors to keep the signal at 3.17 V
+                        while drawing only 47 µA from the battery, drew the schematic
+                        and routed the PCB in KiCad with zero DRC errors, and wrote
+                        Arduino firmware that averages readings, converts them to the
+                        battery voltage, and flags a low battery.
+                    </p>
+
+                    <p>
+                        I validated the code in simulation and presented the design at
+                        a critical design review.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>KiCad</span>
+                        <span>PCB Design</span>
+                        <span>C++</span>
+                        <span>Arduino</span>
+                        <span>Wokwi</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- UCSD DORM FLU TRACKER (WOMEN IN COMPUTING) -->
+
+            <article class="project-card">
+
+                <div class="project-placeholder">
+                    <div>
+                        <span>📍</span>
+                        <h4>UCSD Dorm Flu Tracker</h4>
+                    </div>
+                </div>
+
+                <div class="project-content">
+
+                    <p class="project-label">WEB DEVELOPMENT · WOMEN IN COMPUTING</p>
+
+                    <h3>UCSD Dorm Flu Tracker</h3>
+
+                    <p>
+                        A website where UC San Diego students can anonymously report
+                        flu symptoms and see where reports are concentrated on a campus
+                        map. Reports expire automatically after five days.
+                    </p>
+
+                    <p>
+                        Built with a five-person team through Women in Computing. As the
+                        team's Build Master, I set up the repository and the first
+                        version of the campus map, managed our Firebase project, and
+                        reviewed and merged teammates' pull requests. The site uses a
+                        Java Spring Boot backend deployed on Render with Firebase
+                        Firestore and Authentication.
+                    </p>
+
+                    <div class="project-links">
+                        <a
+                            href="https://github.com/riya-235/WICTeam9"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-demo-link"
+                        >
+                            View on GitHub →
+                        </a>
+                    </div>
+
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>MapLibre</span>
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>Firebase</span>
+                        <span>Git</span>
+                    </div>
+
+                </div>
+
+            </article>
+
 
             <!-- CONNECT 4 -->
 
@@ -536,6 +645,67 @@
             </div>
 
             <div class="experience-list">
+
+
+                <article class="experience-item">
+
+                    <div class="experience-date">
+                        Fall 2026 — Present
+                    </div>
+
+                    <div class="experience-info">
+                        <h3>Avionics Software Team Member</h3>
+
+                        <p class="experience-company">
+                            Triton Astronautics Research Systems (TARS), UC San Diego
+                        </p>
+
+                        <p>
+                            Working on avionics for the team's balloon payloads.
+                            Designed a battery voltage monitor in KiCad, from
+                            schematic through PCB layout and DRC, wrote its Arduino
+                            firmware, and presented it at a critical design review.
+                        </p>
+
+                        <div class="experience-tags">
+                            <span>KiCad</span>
+                            <span>C++</span>
+                            <span>Arduino</span>
+                            <span>ESP32</span>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <article class="experience-item">
+
+                    <div class="experience-date">
+                        Fall 2026 — Present
+                    </div>
+
+                    <div class="experience-info">
+                        <h3>Embedded Team Member</h3>
+
+                        <p class="experience-company">
+                            Triton Robotics, UC San Diego
+                        </p>
+
+                        <p>
+                            Writing C++ for competition robot microcontrollers:
+                            reading IMU data over I2C, messaging over CAN, and
+                            debugging hardware and software together.
+                        </p>
+
+                        <div class="experience-tags">
+                            <span>C++</span>
+                            <span>Embedded</span>
+                            <span>I2C</span>
+                            <span>CAN</span>
+                        </div>
+                    </div>
+
+                </article>
 
 
                 <article class="experience-item">
